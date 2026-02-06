@@ -1,0 +1,32 @@
+body {
+    background-color: #edf4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.image-row {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.image-row img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.image-row img:hover {
+    transform: scale(1.05);
+}
+
+h1 {
+    color: #495b7d;
+    text-align: center;
+    margin-bottom: 20px;
+
+}
